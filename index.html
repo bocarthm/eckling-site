@@ -1,116 +1,19 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eckling Pro: practice futures trading, explained in plain words</title>
-<meta name="description" content="Eckling Pro is a practice-trading app for futures. It shows in plain words whether it is working, what it did and what could move the market.">
-<meta name="theme-color" content="#111419">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2354a9e8'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='14' font-weight='700' text-anchor='middle' fill='%23111419'%3EEP%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to the content</a>
-<div class="glow" aria-hidden="true"><span></span><span></span><span></span></div>
-
-<header class="bar">
-  <a class="brand" href="#top">Eckling Pro</a>
-  <nav aria-label="Sections">
-    <a href="#screens">The app</a>
-    <a href="#calculator">Calculator</a>
-    <a href="#safety">Safety</a>
-  </nav>
-</header>
-
-<main id="main">
-  <section class="hero" id="top">
-    <h1>Practice futures trading you can actually follow</h1>
-    <p class="lead">Eckling Pro runs on practice money and says in everyday words whether it is working, what it did today and what could move the market.</p>
-    <p class="actions">
-      <a class="button" href="#screens">See the app</a>
-      <a class="button quiet" href="#calculator">Try the calculator</a>
-    </p>
-    <p class="note">A personal project in development. It is not for sale.</p>
-    <figure class="shot">
-      <img src="img/dashboard.png" width="1920" height="1080" alt="Eckling Pro dashboard with sample data: a status saying everything is working, a Nasdaq price chart, a watchlist, the practice account, orders, coming reports and app health.">
-      <figcaption>Shown with made-up sample data, not real prices or results.</figcaption>
-    </figure>
-  </section>
-
-  <section id="screens">
-    <h2>What you see in the app</h2>
-    <div class="cards">
-      <article class="card" data-reveal>
-        <h3>One clear answer first</h3>
-        <p>The top of the screen tells you if everything is working or if something needs your attention. When the app can't check, it says so.</p>
-      </article>
-      <article class="card" data-reveal>
-        <h3>A morning briefing</h3>
-        <p>Where the Nasdaq and S&amp;P 500 stand, the next government reports, and ten things that often move the market.</p>
-      </article>
-      <article class="card" data-reveal>
-        <h3>A stop button</h3>
-        <p>One button asks the app to cancel its orders, close open trades and block new ones. If that isn't confirmed, it tells you.</p>
-      </article>
-    </div>
-    <figure class="shot" data-reveal>
-      <img src="img/morning.png" width="1920" height="1080" loading="lazy" alt="Eckling Pro morning briefing with sample data, showing market levels for the Nasdaq and the S&P 500.">
-      <figcaption>Morning briefing, shown with made-up sample data.</figcaption>
-    </figure>
-
-    <h2 class="sub">Ten things that move the market in the morning</h2>
-    <p class="muted">A general guide, roughly from biggest to smallest. It is not measured from any results.</p>
-    <ol class="movers">
-      <li data-reveal>Jobs report</li>
-      <li data-reveal>Inflation report (CPI)</li>
-      <li data-reveal>Interest rate news</li>
-      <li data-reveal>News from giant tech companies</li>
-      <li data-reveal>Spending report (PCE)</li>
-      <li data-reveal>Business price report (PPI)</li>
-      <li data-reveal>Government borrowing costs</li>
-      <li data-reveal>Shopping and growth reports</li>
-      <li data-reveal>News from overnight</li>
-      <li data-reveal>The opening bell</li>
-    </ol>
-  </section>
-
-  <section id="calculator">
-    <h2>What would one trade risk?</h2>
-    <p class="muted">For one Nasdaq micro futures contract, where 1 point is $2. This is only arithmetic. Nothing is sent or saved.</p>
-    <form class="card calc" id="calc" novalidate onsubmit="return false">
-      <fieldset>
-        <legend>First step</legend>
-        <label><input type="radio" name="side" value="buy" checked> Buy first</label>
-        <label><input type="radio" name="side" value="sell"> Sell first</label>
-      </fieldset>
-      <div class="fields">
-        <label for="start">Starting price<input id="start" inputmode="decimal" autocomplete="off" placeholder="for example 20000"></label>
-        <label for="stop">Stop price<input id="stop" inputmode="decimal" autocomplete="off" placeholder="for example 19975"></label>
-        <label for="target">Target price (optional)<input id="target" inputmode="decimal" autocomplete="off" placeholder="for example 20040"></label>
-      </div>
-      <output id="result" aria-live="polite">Type a starting price and a stop price.</output>
-    </form>
-  </section>
-
-  <section id="safety">
-    <h2>Safety, stated plainly</h2>
-    <ul class="facts">
-      <li data-reveal><strong>Practice money.</strong> The app is set to place orders on a practice account, with real money locked off.</li>
-      <li data-reveal><strong>Runs on one computer.</strong> It works with NinjaTrader 8 on the owner's own PC. This website is not connected to it or to any account.</li>
-      <li data-reveal><strong>No proven profit.</strong> Nothing here shows the app makes money. A forward test on practice money is how that question is being studied.</li>
-    </ul>
-  </section>
-</main>
-
-<footer>
-  <p>Eckling Pro is for learning. Nothing on this page is financial advice or a suggestion to trade. Futures trading carries a high risk of loss, and you can lose more than you put in. A stop order does not guarantee the price you get.</p>
-  <p>NinjaTrader is a trademark of its owner. Eckling Pro is not affiliated with or endorsed by NinjaTrader.</p>
-  <p>Contact: <a href="mailto:eckling@eckling.com">eckling@eckling.com</a></p>
-</footer>
-
-<script src="vendor/gsap.min.js"></script>
-<script src="vendor/ScrollTrigger.min.js"></script>
-<script src="vendor/lenis.min.js"></script>
-<script src="site.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300c805'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='14' font-weight='700' text-anchor='middle' fill='%23000'%3EEP%3C/text%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eckling Pro: practice futures trading, explained in plain words</title>
+    <meta name="description" content="Eckling Pro is a practice-trading app for futures. Try its screens with invented sample data: charts, drawing tools, layouts and a risk calculator." />
+    <meta name="theme-color" content="#000000" />
+    <script type="module" crossorigin src="./assets/index-BAj-2yGd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B3RKWIKQ.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p>Eckling Pro is a practice-trading app for futures. This demonstration needs JavaScript. It shows invented sample data and is not financial advice. Futures trading carries a high risk of loss. Contact: eckling@eckling.com</p>
+    </noscript>
+  </body>
 </html>
